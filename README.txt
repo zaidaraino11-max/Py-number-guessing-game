@@ -27,13 +27,13 @@ A simple command-line number guessing game written in Python. Select a difficult
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/number-guessing-game.git
+git clone https://github.com/zaidaraino11-max/Py-number-guessing-game
 ```
 
 Go to the project folder:
 
 ```bash
-cd number-guessing-game
+cd Py-number-guessing-game
 ```
 
 Run the game:
